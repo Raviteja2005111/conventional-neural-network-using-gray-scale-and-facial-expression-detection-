@@ -1,0 +1,2 @@
+# conventional-neural-network-using-gray-scale-and-facial-expression-detection-
+Convolutional Neural Network (CNN) using grayscale images for facial expression detection classifies human emotions such as happy, sad, angry, fear, surprise, disgust, and neutral. The model automatically extracts facial features, enabling accurate and recognition for applications in healthcare, security, and human-computer interaction.
